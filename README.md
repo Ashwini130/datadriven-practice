@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/active_brook_6259), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Weekend Warriors](./practice/sql/weekend-warriors) | SQL | Medium | 2026-12-12 |
 | [Bronze Medal](./practice/sql/bronze-medal) | SQL | Medium | 2026-12-12 |
 
 <!-- datadriven:index:end -->
