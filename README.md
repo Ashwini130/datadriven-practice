@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/active_brook_6259), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [10 Lowest Uptime Services](./practice/sql/10-lowest-uptime-services) | SQL | Medium | 2026-12-13 |
 | [The Rolling Peak](./practice/python/the-rolling-peak) | Python | Medium | 2026-12-13 |
 | [The Window Cleaner](./practice/python/the-window-cleaner) | Python | Medium | 2026-12-13 |
 | [Find the Fifth Largest Cost](./practice/sql/find-the-fifth-largest-cost) | SQL | Medium | 2026-12-12 |
