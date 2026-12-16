@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/active_brook_6259), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Event Bucketer](./practice/python/the-event-bucketer) | Python | Easy | 2026-12-16 |
 | [Bargains and Budget-Busters](./practice/sql/bargains-and-budget-busters) | SQL | Hard | 2026-12-16 |
 | [The Forward Fill](./practice/python/the-forward-fill) | Python | Easy | 2026-12-14 |
 | [The Long Run](./practice/python/the-long-run) | Python | Medium | 2026-12-14 |
