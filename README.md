@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/active_brook_6259), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Mirror Index](./practice/python/the-mirror-index) | Python | Medium | 2026-12-21 |
 | [The Row Count Surprise](./practice/sql/the-row-count-surprise) | SQL | Easy | 2026-12-21 |
 | [Long Messages](./practice/spark/long-messages) | Spark | Hard | 2026-12-21 |
 | [Daily Error Count Change](./practice/sql/daily-error-count-change) | SQL | Medium | 2026-12-18 |
