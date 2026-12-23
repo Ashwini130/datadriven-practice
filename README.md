@@ -9,7 +9,7 @@ Scored work from [DataDriven](https://datadriven.io/u/active_brook_6259), commit
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
 | [The Mirror Index](./practice/python/the-mirror-index) | Python | Medium | 2026-12-21 |
-| [The Row Count Surprise](./practice/sql/the-row-count-surprise) | SQL | Easy | 2026-12-21 |
+| [The Unmatched](./practice/sql/the-unmatched) | SQL | Easy | 2026-12-21 |
 | [Saying Too Much](./practice/spark/saying-too-much) | Spark | Hard | 2026-12-21 |
 | [Fresh Trouble](./practice/sql/fresh-trouble) | SQL | Medium | 2026-12-18 |
 | [Shifting Clouds](./practice/sql/shifting-clouds) | SQL | Medium | 2026-12-16 |
