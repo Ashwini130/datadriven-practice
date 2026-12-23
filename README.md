@@ -13,7 +13,7 @@ Scored work from [DataDriven](https://datadriven.io/u/active_brook_6259), commit
 | [Saying Too Much](./practice/spark/saying-too-much) | Spark | Hard | 2026-12-21 |
 | [Fresh Trouble](./practice/sql/fresh-trouble) | SQL | Medium | 2026-12-18 |
 | [Shifting Clouds](./practice/sql/shifting-clouds) | SQL | Medium | 2026-12-16 |
-| [The Event Bucketer](./practice/python/the-event-bucketer) | Python | Easy | 2026-12-16 |
+| [The Loudest Hour](./practice/python/the-loudest-hour) | Python | Easy | 2026-12-16 |
 | [Bargains and Budget-Busters](./practice/sql/bargains-and-budget-busters) | SQL | Hard | 2026-12-16 |
 | [Until Further Notice](./practice/python/until-further-notice) | Python | Easy | 2026-12-14 |
 | [The Long Run](./practice/python/the-long-run) | Python | Medium | 2026-12-14 |
