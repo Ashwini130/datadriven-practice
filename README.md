@@ -12,7 +12,7 @@ Scored work from [DataDriven](https://datadriven.io/u/active_brook_6259), commit
 | [The Row Count Surprise](./practice/sql/the-row-count-surprise) | SQL | Easy | 2026-12-21 |
 | [Long Messages](./practice/spark/long-messages) | Spark | Hard | 2026-12-21 |
 | [Daily Error Count Change](./practice/sql/daily-error-count-change) | SQL | Medium | 2026-12-18 |
-| [Cloud Cost Trend Analysis](./practice/sql/cloud-cost-trend-analysis) | SQL | Medium | 2026-12-16 |
+| [Shifting Clouds](./practice/sql/shifting-clouds) | SQL | Medium | 2026-12-16 |
 | [The Event Bucketer](./practice/python/the-event-bucketer) | Python | Easy | 2026-12-16 |
 | [Bargains and Budget-Busters](./practice/sql/bargains-and-budget-busters) | SQL | Hard | 2026-12-16 |
 | [Until Further Notice](./practice/python/until-further-notice) | Python | Easy | 2026-12-14 |
