@@ -18,7 +18,7 @@ Scored work from [DataDriven](https://datadriven.io/u/active_brook_6259), commit
 | [The Forward Fill](./practice/python/the-forward-fill) | Python | Easy | 2026-12-14 |
 | [The Long Run](./practice/python/the-long-run) | Python | Medium | 2026-12-14 |
 | [7-Check Rolling Average](./practice/sql/7-check-rolling-average) | SQL | Medium | 2026-12-14 |
-| [10 Lowest Uptime Services](./practice/sql/10-lowest-uptime-services) | SQL | Medium | 2026-12-13 |
+| [Rock Bottom](./practice/sql/rock-bottom) | SQL | Medium | 2026-12-13 |
 | [A Good Run](./practice/python/a-good-run) | Python | Medium | 2026-12-13 |
 | [No Familiar Faces](./practice/python/no-familiar-faces) | Python | Medium | 2026-12-13 |
 | [Find the Fifth Largest Cost](./practice/sql/find-the-fifth-largest-cost) | SQL | Medium | 2026-12-12 |
