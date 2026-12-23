@@ -21,7 +21,7 @@ Scored work from [DataDriven](https://datadriven.io/u/active_brook_6259), commit
 | [Rock Bottom](./practice/sql/rock-bottom) | SQL | Medium | 2026-12-13 |
 | [A Good Run](./practice/python/a-good-run) | Python | Medium | 2026-12-13 |
 | [No Familiar Faces](./practice/python/no-familiar-faces) | Python | Medium | 2026-12-13 |
-| [Find the Fifth Largest Cost](./practice/sql/find-the-fifth-largest-cost) | SQL | Medium | 2026-12-12 |
+| [Sky High Charges](./practice/sql/sky-high-charges) | SQL | Medium | 2026-12-12 |
 | [Where the Fleet Lives](./practice/sql/where-the-fleet-lives) | SQL | Hard | 2026-12-12 |
 | [Weekend Warriors](./practice/sql/weekend-warriors) | SQL | Medium | 2026-12-12 |
 | [Bronze Medal](./practice/sql/bronze-medal) | SQL | Medium | 2026-12-12 |
